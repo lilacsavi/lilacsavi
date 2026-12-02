@@ -60,45 +60,45 @@ export default function MediaKit() {
 
         {/* Stats */}
         <div className="bg-navy text-cream rounded-2xl p-8 md:p-10 mb-12 print-break-inside">
-          <p className="text-gold text-sm uppercase tracking-[0.2em] mb-6">Pinterest Analytics · Last 30 Days</p>
+          <p className="text-gold text-sm uppercase tracking-[0.2em] mb-6">Pinterest Analytics · Last 60 Days</p>
           <div className="grid grid-cols-2 md:grid-cols-3 gap-6">
             <div>
-              <p className="text-3xl md:text-4xl font-serif text-cream">14.48K</p>
+              <p className="text-3xl md:text-4xl font-serif text-cream">39.04K</p>
               <p className="text-cream/60 text-sm mt-1 flex items-center gap-1">
                 <TrendingUp className="w-3.5 h-3.5 text-green-400" aria-hidden="true" />
-                Impressions · +998%
+                Impressions · +2,390%
               </p>
             </div>
             <div>
-              <p className="text-3xl md:text-4xl font-serif text-cream">3.61K</p>
+              <p className="text-3xl md:text-4xl font-serif text-cream">17.66K</p>
               <p className="text-cream/60 text-sm mt-1 flex items-center gap-1">
                 <Users className="w-3.5 h-3.5 text-green-400" aria-hidden="true" />
-                Total Audience · +1,168%
+                Total Audience · +3,682%
               </p>
             </div>
             <div>
-              <p className="text-3xl md:text-4xl font-serif text-cream">337</p>
+              <p className="text-3xl md:text-4xl font-serif text-cream">1.19K</p>
               <p className="text-cream/60 text-sm mt-1 flex items-center gap-1">
                 <MousePointer className="w-3.5 h-3.5 text-green-400" aria-hidden="true" />
-                Engagements · +3,787%
+                Engagements · +2,866%
               </p>
             </div>
             <div>
-              <p className="text-3xl md:text-4xl font-serif text-cream">121</p>
+              <p className="text-3xl md:text-4xl font-serif text-cream">670</p>
               <p className="text-cream/60 text-sm mt-1 flex items-center gap-1">
                 <Users className="w-3.5 h-3.5 text-green-400" aria-hidden="true" />
-                Engaged Audience · +2,925%
+                Engaged Audience · +4,087%
               </p>
             </div>
             <div>
-              <p className="text-3xl md:text-4xl font-serif text-cream">20</p>
+              <p className="text-3xl md:text-4xl font-serif text-cream">160</p>
               <p className="text-cream/60 text-sm mt-1 flex items-center gap-1">
                 <Bookmark className="w-3.5 h-3.5 text-green-400" aria-hidden="true" />
-                Saves · +1,300%
+                Saves · +4,966%
               </p>
             </div>
             <div>
-              <p className="text-3xl md:text-4xl font-serif text-cream">6</p>
+              <p className="text-3xl md:text-4xl font-serif text-cream">7</p>
               <p className="text-cream/60 text-sm mt-1">Blog Posts Published</p>
             </div>
           </div>
