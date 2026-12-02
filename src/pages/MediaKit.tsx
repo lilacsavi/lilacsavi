@@ -84,13 +84,6 @@ export default function MediaKit() {
               </p>
             </div>
             <div>
-              <p className="text-3xl md:text-4xl font-serif text-cream">670</p>
-              <p className="text-cream/60 text-sm mt-1 flex items-center gap-1">
-                <Users className="w-3.5 h-3.5 text-green-400" aria-hidden="true" />
-                Engaged Audience · +4,087%
-              </p>
-            </div>
-            <div>
               <p className="text-3xl md:text-4xl font-serif text-cream">160</p>
               <p className="text-cream/60 text-sm mt-1 flex items-center gap-1">
                 <Bookmark className="w-3.5 h-3.5 text-green-400" aria-hidden="true" />
